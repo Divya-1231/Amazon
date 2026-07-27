@@ -1,6 +1,6 @@
-# Amzonix 
+# Amazon
 
-A frontend clone of the Amzonix website created using HTML and CSS.
+A frontend clone of the Amazon website created using HTML and CSS.
 
 ## 🚀 Technologies Used
 
@@ -9,7 +9,7 @@ A frontend clone of the Amzonix website created using HTML and CSS.
 
 ## ✨ Features
 
-- Amzonix-style navigation bar
+- Amazon-style navigation bar
 - Responsive homepage layout
 - Product sections
 - Category cards
@@ -18,8 +18,5 @@ A frontend clone of the Amzonix website created using HTML and CSS.
 - Image-based product display
 
 ## 📂 Project Structure
-# Amzonix
+# Amazon
 
-This is a frontend practice project created for learning HTML and CSS.
-This is not an official Amzonix website.
-No real products or payments are available.
