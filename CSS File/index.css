@@ -1339,3 +1339,307 @@ header{
 }
 
 }
+
+
+/* =========================================================
+   ENHANCED INTERACTIVE UI & FULL RESPONSIVE SYSTEM
+   ========================================================= */
+
+/* Cart Badge */
+.nav-cart {
+    position: relative;
+}
+.cart-badge {
+    background: #f08804;
+    color: #111;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 2px 6px;
+    margin-left: 4px;
+    display: inline-block;
+    line-height: 1.1;
+}
+
+/* Add to Cart Button */
+.add-to-cart-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 9px 12px;
+    background: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    color: #0f1111;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+.add-to-cart-btn:hover {
+    background: #f7ca00;
+}
+.add-to-cart-btn:active {
+    transform: scale(0.98);
+}
+
+/* Toast Notification */
+#amzonix-toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #232f3e;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    font-size: 0.92rem;
+    z-index: 9999;
+    opacity: 0;
+    transform: translateY(16px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+#amzonix-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slide-out Sidebar Drawer */
+#amzonix-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 9990;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+#amzonix-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+#amzonix-drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    max-width: 85vw;
+    height: 100vh;
+    background: #fff;
+    z-index: 9995;
+    transform: translateX(-100%);
+    transition: transform 0.28s ease;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+#amzonix-drawer.open {
+    transform: translateX(0);
+}
+.drawer-header {
+    background: #232f3e;
+    color: #fff;
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+.drawer-close {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+.drawer-body {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.drawer-body h4 {
+    color: #111;
+    margin-top: 6px;
+    font-size: 0.95rem;
+}
+.drawer-body a {
+    color: #333;
+    text-decoration: none;
+    padding: 6px 4px;
+    border-radius: 4px;
+    font-size: 0.92rem;
+}
+.drawer-body a:hover {
+    background: #eaeded;
+}
+
+/* Cart Page Layout */
+.cart-layout {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+.cart-list {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+.cart-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e7e7e7;
+    align-items: center;
+}
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+.cart-price {
+    font-weight: 700;
+    color: #b12704;
+    margin: 6px 0;
+}
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.qty-controls button {
+    padding: 4px 10px;
+    border: 1px solid #ccc;
+    background: #f0f2f2;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.qty-controls .remove-btn {
+    border: none;
+    background: none;
+    color: #007185;
+    margin-left: 8px;
+}
+.cart-summary {
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.free-delivery {
+    color: #067d62;
+    font-size: 0.88rem;
+    margin: 10px 0 16px;
+}
+.btn-primary {
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+    padding: 10px 16px;
+    background: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    color: #0f1111;
+    font-weight: 600;
+    text-decoration: none;
+}
+.empty-cart {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    margin: 24px auto;
+    max-width: 600px;
+    border-radius: 8px;
+}
+.empty-cart i {
+    font-size: 3rem;
+    color: #febd69;
+    margin-bottom: 12px;
+}
+.empty-cart .btn-primary {
+    max-width: 220px;
+    margin-top: 16px;
+}
+
+/* =========================================================
+   UNIVERSAL RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px 14px;
+        height: auto;
+    }
+    .nav-search {
+        order: 10;
+        width: 100%;
+        max-width: 100%;
+    }
+    .menu-bar {
+        overflow-x: auto;
+        white-space: nowrap;
+        justify-content: flex-start;
+        gap: 14px;
+        padding: 10px 14px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .cart-layout {
+        flex-direction: column;
+    }
+    .cart-summary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-address,
+    .nav-language,
+    .nav-return {
+        display: none;
+    }
+    .panel {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+    .shop-section,
+    .products-grid,
+    .deals-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+        padding: 12px !important;
+    }
+    .box {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    .foot-panel2 {
+        flex-wrap: wrap;
+        gap: 20px;
+        height: auto;
+        padding: 24px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .shop-section,
+    .products-grid,
+    .deals-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .nav-logo img {
+        width: 88px;
+    }
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
