@@ -405,13 +405,21 @@
         renderCart();
     }
 
-    // --- Back to Top ---
+    // --- Back to Top & Logo Home Link ---
     function initBackToTop() {
         const backTop = document.querySelector('.foot-panel1');
         if (backTop) {
             backTop.style.cursor = 'pointer';
             backTop.addEventListener('click', () => {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        const navLogo = document.querySelector('.nav-logo');
+        if (navLogo) {
+            navLogo.style.cursor = 'pointer';
+            navLogo.addEventListener('click', () => {
+                window.location.href = './index.html';
             });
         }
     }
