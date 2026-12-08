@@ -1643,3 +1643,90 @@ header{
         align-items: flex-start;
     }
 }
+
+
+/* =========================================================
+   PERFECT CARD & GRID ALIGNMENT FIX
+   ========================================================= */
+.shop-section,
+.products-grid,
+.deals-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.box {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100%;
+    margin: 0 !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fff;
+    padding: 18px 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.box-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    height: 100%;
+    margin: 0 !important;
+}
+
+.box-content h2 {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    min-height: 2.6em;
+    margin-bottom: 10px;
+}
+
+.box-img,
+.box-content img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.box-content p,
+.box-content a {
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+
+.add-to-cart-btn {
+    margin-top: auto;
+}
+
+@media (max-width: 1199px) {
+    .shop-section,
+    .products-grid,
+    .deals-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .shop-section,
+    .products-grid,
+    .deals-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 540px) {
+    .shop-section,
+    .products-grid,
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+}
