@@ -56,13 +56,14 @@
     function updateCartBadge() {
         const cart = getCart();
         const totalQty = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
-        const cartLinks = document.querySelectorAll('.nav-cart a, .nav-cart');
-        cartLinks.forEach((el) => {
-            let badge = el.querySelector('.cart-badge');
+        const cartContainers = document.querySelectorAll('.nav-cart');
+        cartContainers.forEach((container) => {
+            const target = container.querySelector('a') || container;
+            let badge = target.querySelector('.cart-badge');
             if (!badge) {
                 badge = document.createElement('span');
                 badge.className = 'cart-badge';
-                el.appendChild(badge);
+                target.appendChild(badge);
             }
             badge.textContent = totalQty;
         });
